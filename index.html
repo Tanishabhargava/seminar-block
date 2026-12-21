@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seminar Block Booking</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main>
+  <h1>Seminar Block Booking</h1>
+  <p id="standins" class="note"></p>
+  <label class="date">Date <input type="date" id="date"></label>
+
+  <section class="stats">
+    <div><h2>People at <input type="time" id="moment" aria-label="Moment"></h2><output id="now"></output></div>
+    <div><h2>Peak this day</h2><output id="peak"></output></div>
+    <div><h2>Power and AC on for</h2><output id="power"></output></div>
+  </section>
+
+  <section>
+    <h2>Book a room</h2>
+    <form id="form">
+      <label>Room <select id="room"></select></label>
+      <label>Event <input id="title" maxlength="80"></label>
+      <label>People <input type="number" id="people" min="1"></label>
+      <label>Start <input type="time" id="start"></label>
+      <label>End <input type="time" id="end"></label>
+      <button>Book</button>
+    </form>
+    <p id="message" role="status"></p>
+  </section>
+
+  <section>
+    <h2>Day view (00:00 to 24:00)</h2>
+    <div id="timeline"></div>
+    <ul id="list"></ul>
+  </section>
+</main>
+</body>
+</html>
